@@ -1,6 +1,6 @@
 # Mihai Bărăscu
 
-Full-stack TypeScript engineer. I build system integrations and applied AI features: data pipelines between business systems, MCP servers and assistants that work on real data, and the web apps around them.
+I build system integrations and applied AI features: data pipelines between business systems, MCP servers and assistants that work on real data, and the web apps around them.
 
 [LinkedIn](https://www.linkedin.com/in/mihai-barascu/)
 
